@@ -1,5 +1,6 @@
 Alrai Sector CB-O a6-3
 Alrai Sector DB-O a6-3
+Alrai Sector FW-W c1-21
 Alrai Sector FW-W c1-25
 Alrai Sector HH-M a7-1
 Alrai Sector HH-V b2-1
