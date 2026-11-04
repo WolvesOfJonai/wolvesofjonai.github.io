@@ -6,6 +6,7 @@ Alrai Sector HH-M a7-1
 Alrai Sector HH-V b2-1
 Alrai Sector HH-V b2-7
 Alrai Sector IR-W c1-29
+Alrai Sector KC-V b2-6
 Alrai Sector LS-T b3-7
 Alrai Sector LX-U c2-35
 Alrai Sector OY-R b4-1
